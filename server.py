@@ -131,7 +131,7 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     init()
     port = int(os.getenv("PORT", 5172))
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
     print(f"Flashkart is running at http://127.0.0.1:{port}", flush=True)
     try:
         server.serve_forever()
