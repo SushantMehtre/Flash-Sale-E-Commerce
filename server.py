@@ -7,8 +7,8 @@ from contextlib import contextmanager
 ROOT = Path(__file__).resolve().parent
 TESTING = os.getenv("APP_TEST_MODE") == "1"
 URL = None if TESTING else os.getenv("DATABASE_URL")
-if not TESTING and not (URL and os.getenv("REDIS_URL")):
-    raise SystemExit("Run docker compose up --build in this folder. DATABASE_URL and REDIS_URL are required.")
+if not TESTING and bool(URL) != bool(os.getenv("REDIS_URL")):
+    raise SystemExit("Set both DATABASE_URL and REDIS_URL, or leave both unset for local mode.")
 cache = None
 if URL:
     import psycopg
@@ -111,23 +111,9 @@ class Handler(BaseHTTPRequestHandler):
                 require(0 <= size <= 8192)
                 body = json.loads(self.rfile.read(size)) if size else {}
                 require(isinstance(body,dict))
-                if path == "/live":
-                    result = {"alive":True}
-                else:
-                    with database() as query:
-                        if path == "/health":
-                            query("SELECT 1")
-                            result = {"ready": cache.ping() if cache else True,
-                                      "database": "postgresql" if URL else "test",
-                                      "cache": "redis" if cache else "test"}
-                        else:
-                            result = api(query,self.command+" "+path,body)
+                with database() as query:
+                    result = api(query,self.command+" "+path,body)
                 data = json.dumps(result).encode()
-                if cache and path == "/checkout" and os.getenv("ENABLE_WORKER") == "1":
-                    try:
-                        cache.lpush("confirmations", result["id"])
-                    except redis.RedisError:
-                        self.log_error("Could not queue confirmation for %s", result["id"])
         except (ValueError, TypeError, KeyError, IndexError) as error:
             status = 409
             data = json.dumps({"error":str(error) if type(error) is ValueError else "Invalid request"}).encode()
@@ -144,4 +130,12 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     init()
-    ThreadingHTTPServer(("0.0.0.0" if URL else "127.0.0.1",int(os.getenv("PORT",5172))),Handler).serve_forever()
+    port = int(os.getenv("PORT", 5172))
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    print(f"Flashkart is running at http://127.0.0.1:{port}", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
