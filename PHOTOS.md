@@ -1,0 +1,27 @@
+# Photo sources
+
+Third-party images for this demo. Verify permission before publication. Bus photos are illustrative.
+
+- [photo0.jpeg](https://www.jbhifi.com.au/cdn/shop/products/623350-Product-0-I-638126564840845157.jpg?v=1677031104)
+- [photo1.png](https://skay.ua/277456/samsung-galaxy-a16-8256gb-gray-sm-a165fzaceuc.jpg)
+- [photo2.jpeg](https://0990b9.a-cdn.akinoncloud.com/products/2024/07/08/4616518/12d6ff8a-1ef6-4cb3-9d8c-24779ac4f03c_size3840x3840_cropCenter.jpg)
+- [photo3.jpeg](https://m.media-amazon.com/images/I/41Di5nd5GvL.jpg)
+- [photo4.jpeg](https://thecamerastore.com/cdn/shop/products/Canon-EOS-R50_800x.jpg?v=1764305174)
+- [photo5.webp](https://yantranepal.com/wp-content/uploads/2024/06/Lenovo-IdeaPad-Slim-3-14IAH8-Intel-Core-i5-12450H-Processor-16GB-Ram512GB-SSD-14-Inch-FHD-Display-Windows-11-Home-Arctic-Grey-1.37-Kg-1.webp)
+- [photo6.jpeg](https://wildcraft.com/media/catalog/product/1/_/1_3862.jpg?width=960)
+- [photo7.jpeg](https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc18e6fea/images/hi-res/8E/F7/R2925014_32.jpg?sh=765&sw=765)- [listing0.jpeg](https://www.apple.com/newsroom/images/2024/09/get-ready-to-upgrade-to-the-new-iphone-16-apple-watch-and-airpods-lineups/article/Apple-AirPods-Pro-2_inline.jpg.large_2x.jpg)
+- [listing1.png](https://logitech.onlinesalestore.pk/cdn/shop/files/logitech-mx-master-3s-mouse-pale-grey-03.png?v=1700921052)
+- [listing2.png](https://do0qgyb1bidus.cloudfront.net/media/catalog/product/a/m/am-kp12-16-bk_15__1.png?height=265&image-type=image&store=default&width=265)
+- [listing3.png](https://img-prd-pim.poorvika.com/product/Sony-playstation-5-slim-standard-d-chassi-white-Product-View.png)
+- [listing4.jpeg](https://cdn.shopify.com/s/files/1/0630/5362/7541/files/SM-X510NZAEEUB_2.jpg?v=1739536057)
+- [listing5.jpeg](https://assets.kmart.com.au/transform/bd5d7e32-e784-4383-8d2a-0d5610707b1d/110047020-1?io=transform%3Afit%2Cwidth%3A3840%2Cheight%3A4800&quality=90)
+- [listing6.webp](https://i5.walmartimages.com/asr/859f0966-0819-4d48-948c-823d0bffcb81.b0d80443cac6c50450ade442bd0afefe.jpeg)
+- [listing7.webp](https://mdcomputers.in/image/catalog/monitor/l%20g/24gs65f-b/24gs65f-b-image-main0.webp)
+- [listing8.jpeg](https://nvs.tn-cdn.net/2025/01/Noi-chien-khong-dau-Philips-HD9200-90-2.jpg)
+- [listing9.png](https://rukminim2.flixcart.com/image/480/640/xif0q/electric-kettle/w/g/r/-enriched-transparent-original-imaggkhdr4thnypr.png?q=20)
+- [listing10.jpeg](https://www.milton.in/cdn/shop/files/Elfin_750_Steel_1_065d7472-945e-4eb5-b19c-f19324bbe0ae.jpg?v=1744016064&width=2000)
+- [listing11.jpeg](https://myborosil.com/cdn/shop/files/my-borosil-glass-lunchboxes-set-of-4-320-ml-x-2-240-ml-x-2-alfa-green-universal-glass-lunch-box-33717014986890_1445x.jpg?v=1707140303)
+- [listing12.jpeg](https://i.ebayimg.com/images/g/2s0AAOSw~lpkbzrr/s-l1200.jpg)
+- [listing13.png](https://media-ik.croma.com/Croma%20Assets/Small%20Appliances/Garment%20Care/Images/317258_0__IetQtceh.png?updatedAt=1758280598107)
+- [listing14.jpeg](https://contents.mediadecathlon.com/p2943586/1cr1/k%2484b1fdabbf565e6944b1017e7f659311/prod.jpg?f=3000x0&format=auto)
+- [listing15.jpeg](https://d2j6dbq0eux0bg.cloudfront.net/images/88761131/3934645023.jpg)
